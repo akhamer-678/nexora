@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" width="1400" height="1000" role="img">
+  <title>maison-vela — after</title><defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141414"/>
+      <stop offset="0.55" stop-color="#0D0D0D"/>
+      <stop offset="1" stop-color="#0A0A0A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="939.17" cy="344.24" r="840" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5C158" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#E5C158" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5F5F0" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#F5F5F0" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.78">
+      <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
+    </radialGradient>
+  </defs>
+  
+    <rect width="1400" height="1000" fill="url(#ground)"/>
+    <g stroke="#F5F5F0" stroke-opacity="0.05" stroke-width="1"><line x1="117" y1="0" x2="117" y2="1000"/><line x1="234" y1="0" x2="234" y2="1000"/><line x1="351" y1="0" x2="351" y2="1000"/><line x1="468" y1="0" x2="468" y2="1000"/><line x1="585" y1="0" x2="585" y2="1000"/><line x1="702" y1="0" x2="702" y2="1000"/><line x1="819" y1="0" x2="819" y2="1000"/><line x1="936" y1="0" x2="936" y2="1000"/><line x1="1053" y1="0" x2="1053" y2="1000"/><line x1="1170" y1="0" x2="1170" y2="1000"/><line x1="1287" y1="0" x2="1287" y2="1000"/><line x1="0" y1="117" x2="1400" y2="117"/><line x1="0" y1="234" x2="1400" y2="234"/><line x1="0" y1="351" x2="1400" y2="351"/><line x1="0" y1="468" x2="1400" y2="468"/><line x1="0" y1="585" x2="1400" y2="585"/><line x1="0" y1="702" x2="1400" y2="702"/><line x1="0" y1="819" x2="1400" y2="819"/><line x1="0" y1="936" x2="1400" y2="936"/></g>
+    <rect x="561.08" y="0" width="194.72" height="1000" fill="url(#shaft)"/>
+    <rect width="1400" height="776.02" fill="#000000" fill-opacity="0.18"/>
+    <rect x="469.99" y="417.56" width="473.07" height="291.84" rx="2" fill="#222222" fill-opacity="0.28" stroke="#D4AF37" stroke-opacity="0.14"/><rect x="869.58" y="208.9" width="318.67" height="292.44" rx="2" fill="#222222" fill-opacity="0.4" stroke="#D4AF37" stroke-opacity="0.14"/><rect x="988.68" y="396.89" width="325.09" height="271.58" rx="2" fill="#222222" fill-opacity="0.52" stroke="#D4AF37" stroke-opacity="0.14"/>
+    <line x1="0" y1="776.02" x2="1400" y2="776.02" stroke="#D4AF37" stroke-opacity="0.5"/>
+    <rect x="1176" y="80" width="14" height="14" transform="rotate(45 1183 87)" fill="#D4AF37"/>
+    <rect width="1400" height="1000" fill="url(#vignette)"/>
+</svg>

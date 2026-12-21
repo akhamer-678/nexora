@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" width="1400" height="1000" role="img">
+  <title>aurum-tower — before</title>
+  
+    <rect width="1400" height="1000" fill="#0B0B0B"/>
+    <g stroke="#F5F5F0" stroke-opacity="0.045" stroke-width="1"><line x1="70" y1="0" x2="70" y2="1000"/><line x1="140" y1="0" x2="140" y2="1000"/><line x1="210" y1="0" x2="210" y2="1000"/><line x1="280" y1="0" x2="280" y2="1000"/><line x1="350" y1="0" x2="350" y2="1000"/><line x1="420" y1="0" x2="420" y2="1000"/><line x1="490" y1="0" x2="490" y2="1000"/><line x1="560" y1="0" x2="560" y2="1000"/><line x1="630" y1="0" x2="630" y2="1000"/><line x1="700" y1="0" x2="700" y2="1000"/><line x1="770" y1="0" x2="770" y2="1000"/><line x1="840" y1="0" x2="840" y2="1000"/><line x1="910" y1="0" x2="910" y2="1000"/><line x1="980" y1="0" x2="980" y2="1000"/><line x1="1050" y1="0" x2="1050" y2="1000"/><line x1="1120" y1="0" x2="1120" y2="1000"/><line x1="1190" y1="0" x2="1190" y2="1000"/><line x1="1260" y1="0" x2="1260" y2="1000"/><line x1="1330" y1="0" x2="1330" y2="1000"/><line x1="0" y1="70" x2="1400" y2="70"/><line x1="0" y1="140" x2="1400" y2="140"/><line x1="0" y1="210" x2="1400" y2="210"/><line x1="0" y1="280" x2="1400" y2="280"/><line x1="0" y1="350" x2="1400" y2="350"/><line x1="0" y1="420" x2="1400" y2="420"/><line x1="0" y1="490" x2="1400" y2="490"/><line x1="0" y1="560" x2="1400" y2="560"/><line x1="0" y1="630" x2="1400" y2="630"/><line x1="0" y1="700" x2="1400" y2="700"/><line x1="0" y1="770" x2="1400" y2="770"/><line x1="0" y1="840" x2="1400" y2="840"/><line x1="0" y1="910" x2="1400" y2="910"/><line x1="0" y1="980" x2="1400" y2="980"/></g>
+    <g stroke="#F5F5F0" stroke-opacity="0.09" stroke-width="1"><line x1="280" y1="0" x2="280" y2="1000"/><line x1="560" y1="0" x2="560" y2="1000"/><line x1="840" y1="0" x2="840" y2="1000"/><line x1="1120" y1="0" x2="1120" y2="1000"/><line x1="0" y1="280" x2="1400" y2="280"/><line x1="0" y1="560" x2="1400" y2="560"/><line x1="0" y1="840" x2="1400" y2="840"/></g>
+    
+      <rect x="87.1" y="421.6" width="481.75" height="431.58" fill="none" stroke="#F5F5F0" stroke-opacity="0.2"/>
+      <rect x="99.1" y="433.6" width="457.75" height="407.58" fill="none" stroke="#F5F5F0" stroke-opacity="0.08" stroke-dasharray="4 6"/>
+      <rect x="735.41" y="313.84" width="505.69" height="457.82" fill="none" stroke="#F5F5F0" stroke-opacity="0.2"/>
+      <rect x="747.41" y="325.84" width="481.69" height="433.82" fill="none" stroke="#F5F5F0" stroke-opacity="0.08" stroke-dasharray="4 6"/>
+      <rect x="297.98" y="277.48" width="452.27" height="314.5" fill="none" stroke="#F5F5F0" stroke-opacity="0.2"/>
+      <rect x="309.98" y="289.48" width="428.27" height="290.5" fill="none" stroke="#F5F5F0" stroke-opacity="0.08" stroke-dasharray="4 6"/>
+    <line x1="818.45" y1="0" x2="818.45" y2="1000" stroke="#D4AF37" stroke-opacity="0.5" stroke-dasharray="10 8"/>
+    <line x1="0" y1="630.12" x2="1400" y2="630.12" stroke="#D4AF37" stroke-opacity="0.5" stroke-dasharray="10 8"/>
+    <g stroke="#D4AF37" stroke-opacity="0.7"><line x1="140" y1="0" x2="140" y2="14"/><line x1="280" y1="0" x2="280" y2="14"/><line x1="420" y1="0" x2="420" y2="14"/><line x1="560" y1="0" x2="560" y2="14"/><line x1="700" y1="0" x2="700" y2="14"/><line x1="840" y1="0" x2="840" y2="14"/><line x1="980" y1="0" x2="980" y2="14"/><line x1="1120" y1="0" x2="1120" y2="14"/><line x1="1260" y1="0" x2="1260" y2="14"/><line x1="0" y1="125" x2="14" y2="125"/><line x1="0" y1="250" x2="14" y2="250"/><line x1="0" y1="375" x2="14" y2="375"/><line x1="0" y1="500" x2="14" y2="500"/><line x1="0" y1="625" x2="14" y2="625"/><line x1="0" y1="750" x2="14" y2="750"/><line x1="0" y1="875" x2="14" y2="875"/></g>
+    <circle cx="818.45" cy="630.12" r="4" fill="none" stroke="#D4AF37" stroke-opacity="0.8"/>
+    <rect x="126" y="90" width="14" height="14" transform="rotate(45 133 97)" fill="#D4AF37"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NEXORA">
+  <defs>
+    <linearGradient id="nexora-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E5C158" />
+      <stop offset="0.55" stop-color="#D4AF37" />
+      <stop offset="1" stop-color="#B8942A" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0D0D0D" />
+  <rect
+    x="34"
+    y="34"
+    width="444"
+    height="444"
+    rx="82"
+    fill="none"
+    stroke="url(#nexora-gold)"
+    stroke-opacity="0.32"
+    stroke-width="2"
+  />
+  <path
+    d="M156 368 V144 L356 368 V144"
+    fill="none"
+    stroke="url(#nexora-gold)"
+    stroke-width="16"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+  <path d="M256 232 L282 256 L256 280 L230 256 Z" fill="url(#nexora-gold)" />
+</svg>
