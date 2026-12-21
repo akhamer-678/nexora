@@ -54,7 +54,7 @@ export interface CtaConfig {
   readonly variant?: CtaVariant
 }
 
-export type SocialIcon = 'instagram' | 'linkedin' | 'behance' | 'pinterest' | 'youtube'
+export type SocialIcon = 'instagram' | 'linkedin' | 'facebook' | 'twitter'
 
 export interface SocialLink {
   readonly label: string

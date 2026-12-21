@@ -71,10 +71,10 @@ export const SCOPE_OPTIONS: readonly SelectOption<ServiceScopeId>[] = [
 ]
 
 export const BUDGET_OPTIONS: readonly SelectOption<BudgetTierId>[] = [
-  { value: 'essential', label: { en: 'Up to 250,000 AED', ar: 'حتى ٢٥٠٬٠٠٠ درهم' } },
-  { value: 'signature', label: { en: '250,000 – 750,000 AED', ar: '٢٥٠٬٠٠٠ – ٧٥٠٬٠٠٠ درهم' } },
-  { value: 'prestige', label: { en: '750,000 – 2,000,000 AED', ar: '٧٥٠٬٠٠٠ – ٢٬٠٠٠٬٠٠٠ درهم' } },
-  { value: 'bespoke', label: { en: 'Above 2,000,000 AED', ar: 'أكثر من ٢٬٠٠٠٬٠٠٠ درهم' } },
+  { value: 'essential', label: { en: 'Up to 5,000,000 EGP', ar: 'حتى ٥٬٠٠٠٬٠٠٠ جنيه' } },
+  { value: 'signature', label: { en: '5,000,000 – 15,000,000 EGP', ar: '٥٬٠٠٠٬٠٠٠ – ١٥٬٠٠٠٬٠٠٠ جنيه' } },
+  { value: 'prestige', label: { en: '15,000,000 – 40,000,000 EGP', ar: '١٥٬٠٠٠٬٠٠٠ – ٤٠٬٠٠٠٬٠٠٠ جنيه' } },
+  { value: 'bespoke', label: { en: 'Above 40,000,000 EGP', ar: 'أكثر من ٤٠٬٠٠٠٬٠٠٠ جنيه' } },
 ]
 
 export const TIMELINE_OPTIONS: readonly SelectOption<TimelineId>[] = [

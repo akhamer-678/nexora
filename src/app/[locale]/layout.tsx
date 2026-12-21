@@ -97,8 +97,8 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
       title,
       description: dictionary.meta.description,
       url: `/${activeLocale}`,
-      locale: activeLocale === 'ar' ? 'ar_AE' : 'en_US',
-      alternateLocale: activeLocale === 'ar' ? ['en_US'] : ['ar_AE'],
+      locale: activeLocale === 'ar' ? 'ar_EG' : 'en_US',
+      alternateLocale: activeLocale === 'ar' ? ['en_US'] : ['ar_EG'],
       images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: siteConfig.name }],
     },
     twitter: {

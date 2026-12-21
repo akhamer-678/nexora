@@ -135,11 +135,12 @@ export const en: Dictionary = {
     eyebrow: 'The Studio',
     title: 'Our Vision. Our Signature.',
     lead: 'NEXORA was founded on a single conviction: that a space should be composed as a whole — structure, material and light resolved into one deliberate language.',
+    founderLabel: 'Founder',
     storyHeading: 'How We Work',
     story: [
       'We began as a small drafting table with an outsized ambition: to treat interiors with the rigour usually reserved for architecture. Proportion is drawn before decoration is ever considered, and every material is chosen for how it ages, not merely how it photographs.',
       'That restraint is deliberate. Nothing is decorative for its own sake; every fixed piece, every threshold and every joint exists in service of the whole. It is a discipline that clients feel the moment they walk in — and the reason our spaces stay legible a decade on.',
-      'Today the studio operates across the Gulf, carrying a project from the first interrogation of the brief through procurement, construction and aftercare under one accountable roof.',
+      'Today the studio operates across Egypt, carrying a project from the first interrogation of the brief through procurement, construction and aftercare under one accountable roof.',
     ],
     values: {
       eyebrow: 'Our Principles',
@@ -168,7 +169,7 @@ export const en: Dictionary = {
       { label: 'Founded', value: '2009' },
       { label: 'Disciplines', value: '7' },
       { label: 'Process stages', value: '6' },
-      { label: 'Studio', value: 'Dubai, UAE' },
+      { label: 'Studio', value: 'New Cairo, Egypt' },
     ],
     visitHeading: 'Visit the Studio',
   },

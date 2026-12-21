@@ -12,21 +12,26 @@ export const siteConfig = {
     ar: 'رؤيتنا. بصمتنا.',
   } satisfies LocalizedText,
   description: {
-    en: 'NEXORA is a luxury interior design, architecture and turnkey fit-out studio shaping commercial, hospitality and residential environments.',
-    ar: 'نيكسورا استوديو متخصص في التصميم الداخلي والعمارة والتنفيذ بنظام تسليم المفتاح للمساحات التجارية والفندقية والسكنية الفاخرة.',
+    en: 'NEXORA is a luxury interior design, architecture and turnkey fit-out studio shaping commercial, hospitality and residential environments across Egypt.',
+    ar: 'نيكسورا استوديو متخصص في التصميم الداخلي والعمارة والتنفيذ بنظام تسليم المفتاح للمساحات التجارية والفندقية والسكنية الفاخرة في مصر.',
   } satisfies LocalizedText,
   /** Canonical, locale-less origin. Locale prefixes are appended at build time. */
   url: 'https://www.nexora.studio',
   ogImage: '/og/nexora-cover.jpg',
   foundedYear: 2009,
+  /** Founder & principal of the firm. */
+  founder: {
+    en: 'Eng. Mohamed Samir',
+    ar: 'م. محمد سمير',
+  } satisfies LocalizedText,
   contact: {
     email: 'studio@nexora.studio',
-    phone: '+971 4 000 0000',
+    phone: '+20 10 9518 0928',
     /** Digits only — used to build wa.me deep links. */
-    whatsapp: '971500000000',
+    whatsapp: '201095180928',
     address: {
-      en: 'Studio 12, Design District, Dubai, UAE',
-      ar: 'استوديو ١٢، حي التصميم، دبي، الإمارات',
+      en: 'District 1, Fifth Settlement, New Cairo, Egypt',
+      ar: 'الحي الأول، التجمع الخامس، القاهرة الجديدة، مصر',
     } satisfies LocalizedText,
     hours: {
       en: 'Sun – Thu, 09:00 – 18:00',
@@ -36,8 +41,8 @@ export const siteConfig = {
   socials: [
     { label: 'Instagram', href: 'https://instagram.com/nexora', icon: 'instagram' },
     { label: 'LinkedIn', href: 'https://linkedin.com/company/nexora', icon: 'linkedin' },
-    { label: 'Behance', href: 'https://behance.net/nexora', icon: 'behance' },
-    { label: 'Pinterest', href: 'https://pinterest.com/nexora', icon: 'pinterest' },
+    { label: 'Facebook', href: 'https://facebook.com/nexora', icon: 'facebook' },
+    { label: 'Twitter', href: 'https://x.com/nexora', icon: 'twitter' },
   ] satisfies readonly SocialLink[],
 } as const
 

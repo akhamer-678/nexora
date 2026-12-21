@@ -43,6 +43,11 @@ export function architecturalFirm(locale: Locale): JsonLdNode {
     description: siteConfig.description[locale],
     slogan: siteConfig.tagline[locale],
     foundingDate: String(siteConfig.foundedYear),
+    founder: {
+      '@type': 'Person',
+      name: siteConfig.founder[locale],
+      jobTitle: locale === 'ar' ? 'المؤسس' : 'Founder',
+    },
     email: siteConfig.contact.email,
     telephone: siteConfig.contact.phone,
     image: `${siteConfig.url}${siteConfig.ogImage}`,
@@ -50,12 +55,10 @@ export function architecturalFirm(locale: Locale): JsonLdNode {
     address: {
       '@type': 'PostalAddress',
       streetAddress: siteConfig.contact.address[locale],
-      addressCountry: 'AE',
+      addressLocality: locale === 'ar' ? 'القاهرة الجديدة' : 'New Cairo',
+      addressCountry: 'EG',
     },
-    areaServed: [
-      { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'Country', name: 'Saudi Arabia' },
-    ],
+    areaServed: [{ '@type': 'Country', name: 'Egypt' }],
     knowsAbout: [
       'Interior design',
       'Architecture',
@@ -83,10 +86,7 @@ export function serviceNode(locale: Locale, service: Service): JsonLdNode {
     description: service.description[locale],
     url: absolute(locale, '/services'),
     provider: { '@id': ORGANIZATION_ID },
-    areaServed: [
-      { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'Country', name: 'Saudi Arabia' },
-    ],
+    areaServed: [{ '@type': 'Country', name: 'Egypt' }],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
       name,

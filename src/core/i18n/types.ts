@@ -120,6 +120,7 @@ export interface Dictionary {
     readonly eyebrow: string
     readonly title: string
     readonly lead: string
+    readonly founderLabel: string
     readonly storyHeading: string
     readonly story: readonly string[]
     readonly values: {
