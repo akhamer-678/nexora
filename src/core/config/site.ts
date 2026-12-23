@@ -15,8 +15,13 @@ export const siteConfig = {
     en: 'NEXORA is a luxury interior design, architecture and turnkey fit-out studio shaping commercial, hospitality and residential environments across Egypt.',
     ar: 'نيكسورا استوديو متخصص في التصميم الداخلي والعمارة والتنفيذ بنظام تسليم المفتاح للمساحات التجارية والفندقية والسكنية الفاخرة في مصر.',
   } satisfies LocalizedText,
-  /** Canonical, locale-less origin. Locale prefixes are appended at build time. */
-  url: 'https://www.nexora.studio',
+  /**
+   * Canonical, locale-less origin. Locale prefixes are appended at build time.
+   * Overridable per environment via NEXT_PUBLIC_SITE_URL (e.g. the free
+   * `<project>.vercel.app` URL), falling back to the production domain.
+   * Must include the protocol, e.g. `https://nexora.vercel.app`.
+   */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.nexora.studio',
   ogImage: '/og/nexora-cover.jpg',
   foundedYear: 2009,
   /** Founder & principal of the firm. */
