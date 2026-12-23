@@ -43,6 +43,8 @@ export const siteConfig = {
       ar: 'الأحد – الخميس، ٠٩:٠٠ – ١٨:٠٠',
     } satisfies LocalizedText,
   },
+  /** X (Twitter) handle, with leading @ — used for twitter:site / twitter:creator. */
+  twitterHandle: '@nexora',
   socials: [
     { label: 'Instagram', href: 'https://instagram.com/nexora', icon: 'instagram' },
     { label: 'LinkedIn', href: 'https://linkedin.com/company/nexora', icon: 'linkedin' },

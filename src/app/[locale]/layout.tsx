@@ -103,6 +103,8 @@ export async function generateMetadata({ params }: LayoutProps<'/[locale]'>): Pr
     },
     twitter: {
       card: 'summary_large_image',
+      site: siteConfig.twitterHandle,
+      creator: siteConfig.twitterHandle,
       title,
       description: dictionary.meta.description,
       images: [siteConfig.ogImage],

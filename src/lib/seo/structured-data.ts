@@ -71,6 +71,22 @@ export function architecturalFirm(locale: Locale): JsonLdNode {
 }
 
 /**
+ * The site itself, linking the firm entity to the domain. Emitted on the home
+ * page so search engines map the site → publisher → organisation cleanly.
+ */
+export function webSite(locale: Locale): JsonLdNode {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${siteConfig.url}/#website`,
+    name: siteConfig.name,
+    url: absolute(locale),
+    inLanguage: locale,
+    publisher: { '@id': ORGANIZATION_ID },
+  }
+}
+
+/**
  * A single discipline from the services catalogue, referencing the firm by
  * `@id` and enumerating its capabilities as an offer catalogue.
  */
